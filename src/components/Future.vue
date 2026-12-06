@@ -1,0 +1,1 @@
+<script setup>defineProps({title:String})</script><template><section class="page"><h1>{{title}}</h1><div class="panel"><h2>Módulo reservado</h2><p>Se incorporará en una siguiente etapa. Compartirá los datos del proyecto arquitectónico activo.</p><RouterLink to="/mass">Volver a masa arquitectónica</RouterLink></div></section></template>
